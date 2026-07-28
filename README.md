@@ -27,7 +27,7 @@ The implementation covers the complete lifecycle:
 # Repository Structure
 
 ```text
-01_ETL_ELT_Reverse_ETL/
+ETL_ELT_ReverseETL/
 │
 ├── data/
 │   ├── raw/
