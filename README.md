@@ -1,9 +1,5 @@
 # ETL, ELT & Reverse ETL Pipeline
 
-<p align="center">
-  <img src="images/project_cover.png" alt="ETL ELT Reverse ETL Pipeline" width="100%">
-</p>
-
 ![Python](https://img.shields.io/badge/Python-3.12+-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-Data%20Processing-150458?logo=pandas&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)
